@@ -1,8 +1,8 @@
-\# AWS VPC Peering Project – Secure Cross-VPC Communication
+﻿# AWS VPC Peering Project â€“ Secure Cross-VPC Communication
 
 
 
-\## 1. Project Overview
+## 1. Project Overview
 
 
 
@@ -18,29 +18,29 @@ The project provides practical exposure to AWS cloud infrastructure, networking 
 
 
 
-\## 2. Project Objectives
+## 2. Project Objectives
 
 
 
-\- Create and configure two independent AWS VPC networks.
+- Create and configure two independent AWS VPC networks.
 
-\- Configure public and private subnets.
+- Configure public and private subnets.
 
-\- Establish connectivity using AWS VPC Peering.
+- Establish connectivity using AWS VPC Peering.
 
-\- Configure custom route tables.
+- Configure custom route tables.
 
-\- Deploy EC2 instances in different VPCs.
+- Deploy EC2 instances in different VPCs.
 
-\- Configure security groups for controlled network access.
+- Configure security groups for controlled network access.
 
-\- Understand Bastion Host architecture.
+- Understand Bastion Host architecture.
 
-\- Explore private communication between VPC networks.
+- Explore private communication between VPC networks.
 
 
 
-\## 3. Technologies Used
+## 3. Technologies Used
 
 
 
@@ -66,7 +66,7 @@ The project provides practical exposure to AWS cloud infrastructure, networking 
 
 
 
-\## 4. Network Architecture
+## 4. Network Architecture
 
 
 
@@ -74,7 +74,7 @@ The project uses two VPC networks with separate CIDR ranges to avoid IP address 
 
 
 
-\### 4.1 VPC A Configuration
+### 4.1 VPC A Configuration
 
 
 
@@ -96,7 +96,7 @@ The project uses two VPC networks with separate CIDR ranges to avoid IP address 
 
 
 
-\### 4.2 VPC B Configuration
+### 4.2 VPC B Configuration
 
 
 
@@ -114,7 +114,7 @@ The project uses two VPC networks with separate CIDR ranges to avoid IP address 
 
 
 
-\### 4.3 Network Architecture Diagram
+### 4.3 Network Architecture Diagram
 
 
 
@@ -178,7 +178,7 @@ The project uses two VPC networks with separate CIDR ranges to avoid IP address 
 
 
 
-\## 5. AWS Infrastructure Screenshots
+## 5. AWS Infrastructure Screenshots
 
 
 
@@ -186,79 +186,79 @@ The following screenshots document the AWS infrastructure and configuration perf
 
 
 
-\### 5.1 VPC Configuration
+### 5.1 VPC Configuration
 
 
 
-!\[VPC Configuration](Screenshots/VPC-Configuration.png)
+![VPC Configuration](Screenshots/VPC-Configuration.png)
 
 
 
-\### 5.2 EC2 Instances
+### 5.2 EC2 Instances
 
 
 
-!\[EC2 Instances](Screenshots/EC2-Instances-Running.png)
+![EC2 Instances](Screenshots/EC2-Instances-Running.png)
 
 
 
-\### 5.3 App-A Instance Details
+### 5.3 App-A Instance Details
 
 
 
-!\[App-A Instance Details](Screenshots/App-A-Instance-Details.png)
+![App-A Instance Details](Screenshots/App-A-Instance-Details.png)
 
 
 
-\### 5.4 Route Table Configuration
+### 5.4 Route Table Configuration
 
 
 
-\*\*VPC A – Private Route Table\*\*
+**VPC A â€“ Private Route Table**
 
 
 
-!\[VPC A Private Route Table](Screenshots/Routes-Table-A-Private.png)
+![VPC A Private Route Table](Screenshots/Routes-Table-A-Private.png)
 
 
 
-\*\*VPC A – Public Route Table\*\*
+**VPC A â€“ Public Route Table**
 
 
 
-!\[VPC A Public Route Table](Screenshots/Routes-Tables-A-Public.png)
+![VPC A Public Route Table](Screenshots/Routes-Tables-A-Public.png)
 
 
 
-\*\*VPC B – Private Route Table\*\*
+**VPC B â€“ Private Route Table**
 
 
 
-!\[VPC B Private Route Table](Screenshots/Route-Table-B-Private.png)
+![VPC B Private Route Table](Screenshots/Route-Table-B-Private.png)
 
 
 
-\### 5.5 Security Group Configuration
+### 5.5 Security Group Configuration
 
 
 
-!\[Security Group](<Screenshots/Security group.png>)
+![Security Group](<Screenshots/Security%20group.png>)
 
 
 
-\### 5.6 Additional AWS Configuration
+### 5.6 Additional AWS Configuration
 
 
 
-!\[Additional AWS Configuration 1](<Screenshots/Screenshot 2026-11-29 212454.png>)
+![Additional AWS Configuration 1](<Screenshots/Screenshot%202026-11-29%20212454.png>)
 
 
 
-!\[Additional AWS Configuration 2](<Screenshots/Screenshot 2026-11-29 212804.png>)
+![Additional AWS Configuration 2](<Screenshots/Screenshot%202026-11-29%20212804.png>)
 
 
 
-\## 6. Implementation Steps
+## 6. Implementation Steps
 
 
 
@@ -266,29 +266,29 @@ The project infrastructure was organized around the following implementation sta
 
 
 
-1\. \*\*Create VPC A:\*\* Configure the first VPC using CIDR block `10.10.0.0/16`.
+1. **Create VPC A:** Configure the first VPC using CIDR block `10.10.0.0/16`.
 
-2\. \*\*Create VPC B:\*\* Configure the second VPC using CIDR block `10.20.0.0/16`.
+2. **Create VPC B:** Configure the second VPC using CIDR block `10.20.0.0/16`.
 
-3\. \*\*Configure Subnets:\*\* Create public and private subnets according to the network design.
+3. **Configure Subnets:** Create public and private subnets according to the network design.
 
-4\. \*\*Configure Internet Gateway:\*\* Attach an Internet Gateway to VPC A for public network access.
+4. **Configure Internet Gateway:** Attach an Internet Gateway to VPC A for public network access.
 
-5\. \*\*Configure Route Tables:\*\* Associate the appropriate route tables with the public and private subnets.
+5. **Configure Route Tables:** Associate the appropriate route tables with the public and private subnets.
 
-6\. \*\*Deploy EC2 Instances:\*\* Launch the Bastion Host, App-A, and App-B instances.
+6. **Deploy EC2 Instances:** Launch the Bastion Host, App-A, and App-B instances.
 
-7\. \*\*Configure Security Groups:\*\* Define network access rules for the EC2 instances.
+7. **Configure Security Groups:** Define network access rules for the EC2 instances.
 
-8\. \*\*Configure VPC Peering:\*\* Establish a peering connection between the two VPCs.
+8. **Configure VPC Peering:** Establish a peering connection between the two VPCs.
 
-9\. \*\*Configure Peering Routes:\*\* Add the required routes to the relevant route tables.
+9. **Configure Peering Routes:** Add the required routes to the relevant route tables.
 
-10\. \*\*Test Connectivity:\*\* Verify SSH access and private communication between the instances.
+10. **Test Connectivity:** Verify SSH access and private communication between the instances.
 
 
 
-\## 7. Project Folder Structure
+## 7. Project Folder Structure
 
 
 
@@ -296,59 +296,59 @@ The project infrastructure was organized around the following implementation sta
 
 AWS-VPC-Peering-Project/
 
-│
+â”‚
 
-├── Screenshots/
+â”œâ”€â”€ Screenshots/
 
-│   ├── VPC-Configuration.png
+â”‚   â”œâ”€â”€ VPC-Configuration.png
 
-│   ├── EC2-Instances-Running.png
+â”‚   â”œâ”€â”€ EC2-Instances-Running.png
 
-│   ├── App-A-Instance-Details.png
+â”‚   â”œâ”€â”€ App-A-Instance-Details.png
 
-│   ├── Routes-Table-A-Private.png
+â”‚   â”œâ”€â”€ Routes-Table-A-Private.png
 
-│   ├── Routes-Tables-A-Public.png
+â”‚   â”œâ”€â”€ Routes-Tables-A-Public.png
 
-│   ├── Route-Table-B-Private.png
+â”‚   â”œâ”€â”€ Route-Table-B-Private.png
 
-│   ├── Security group.png
+â”‚   â”œâ”€â”€ Security group.png
 
-│   ├── Screenshot 2026-11-29 212454.png
+â”‚   â”œâ”€â”€ Screenshot 2026-11-29 212454.png
 
-│   └── Screenshot 2026-11-29 212804.png
+â”‚   â””â”€â”€ Screenshot 2026-11-29 212804.png
 
-│
+â”‚
 
-├── architecture/
+â”œâ”€â”€ architecture/
 
-│
+â”‚
 
-├── scripts/
+â”œâ”€â”€ scripts/
 
-│
+â”‚
 
-├── project-details.md
+â”œâ”€â”€ project-details.md
 
-├── README.md
+â”œâ”€â”€ README.md
 
-├── .gitignore
+â”œâ”€â”€ .gitignore
 
-└── .gitattributes
+â””â”€â”€ .gitattributes
 
 ```
 
 
 
-\## 8. Project Status
+## 8. Project Status
 
 
 
-\*\*Infrastructure Configuration:\*\* Completed as documented in the project screenshots.
+**Infrastructure Configuration:** Completed as documented in the project screenshots.
 
 
 
-\*\*Connectivity Validation:\*\* Pending final verification.
+**Connectivity Validation:** Pending final verification.
 
 
 
@@ -360,7 +360,7 @@ No successful connectivity test is claimed until it has been verified.
 
 
 
-\## 9. Learning Outcomes
+## 9. Learning Outcomes
 
 
 
@@ -368,43 +368,43 @@ Through this project, I gained practical exposure to:
 
 
 
-\- AWS cloud infrastructure and VPC networking.
+- AWS cloud infrastructure and VPC networking.
 
-\- Creating and configuring public and private subnets.
+- Creating and configuring public and private subnets.
 
-\- Understanding CIDR blocks and IP addressing.
+- Understanding CIDR blocks and IP addressing.
 
-\- Configuring route tables and network traffic routing.
+- Configuring route tables and network traffic routing.
 
-\- Deploying and managing EC2 instances.
+- Deploying and managing EC2 instances.
 
-\- Understanding VPC Peering architecture.
+- Understanding VPC Peering architecture.
 
-\- Configuring security groups and access permissions.
+- Configuring security groups and access permissions.
 
-\- Understanding Bastion Host-based administration.
-
-
-
-\## 10. Future Enhancements
+- Understanding Bastion Host-based administration.
 
 
 
-\- Complete and document SSH connectivity testing.
-
-\- Verify private communication between App-A and App-B.
-
-\- Add connectivity test screenshots.
-
-\- Implement monitoring using Amazon CloudWatch.
-
-\- Explore automated infrastructure deployment using Terraform.
-
-\- Improve network security with more restrictive access rules.
+## 10. Future Enhancements
 
 
 
-\## 11. Repository
+- Complete and document SSH connectivity testing.
+
+- Verify private communication between App-A and App-B.
+
+- Add connectivity test screenshots.
+
+- Implement monitoring using Amazon CloudWatch.
+
+- Explore automated infrastructure deployment using Terraform.
+
+- Improve network security with more restrictive access rules.
+
+
+
+## 11. Repository
 
 
 
@@ -412,15 +412,15 @@ GitHub Repository:
 
 
 
-\[https://github.com/ashrafizin/AWS-VPC-Peering-Project](https://github.com/ashrafizin/AWS-VPC-Peering-Project)
+[https://github.com/ashrafizin/AWS-VPC-Peering-Project](https://github.com/ashrafizin/AWS-VPC-Peering-Project)
 
 
 
-\## 12. Author
+## 12. Author
 
 
 
-\*\*Mohamed Ashraf K.\*\*
+**Mohamed Ashraf K.**
 
 
 
@@ -428,5 +428,6 @@ MCA Graduate | Aspiring Cloud and Software Professional
 
 
 
-GitHub: \[ashrafizin](https://github.com/ashrafizin)
+GitHub: [ashrafizin](https://github.com/ashrafizin)
+
 
